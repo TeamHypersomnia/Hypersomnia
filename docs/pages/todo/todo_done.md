@@ -7600,3 +7600,7 @@ na marginesie nie widze wielu decali jak strzelam przez skrzynke dynamiczna a ch
 
 - audyt desync dla botow i arena mode
 
+
+- audyt fablem calej obudowki do odpalania, dialogow, steam achievementow
+- early access poprawic opis
+- dodac kosmos do hypersomnia.io

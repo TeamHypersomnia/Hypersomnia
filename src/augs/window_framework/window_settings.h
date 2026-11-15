@@ -36,7 +36,7 @@ namespace augs {
 		bool draw_own_cursor_in_fullscreen = true;
 		bool log_keystrokes = false;
 		vsync_type vsync_mode = vsync_type::OFF;
-		maybe<int> max_fps = maybe<int>::disabled(60);
+		maybe<int> max_fps = maybe<int>::disabled(400);
 		max_fps_type max_fps_method = max_fps_type::YIELD;
 		bool map_caps_lock_to_esc = false;
 		// END GEN INTROSPECTOR

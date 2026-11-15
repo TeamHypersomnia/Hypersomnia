@@ -6,10 +6,9 @@ permalink: brainstorm_now
 summary: That which we are brainstorming at the moment.
 ---
 
-- audyt fablem calej obudowki do odpalania, dialogow, steam achievementow
+- bullet speed zle pokazuje w tabie i byc moze w innyh miejscach tez tam gdzie jest domyslny
+- ten jitter handlowac lepiej, adaptive buffer jakis
 
-- early access poprawic opis
-- dodac kosmos do hypersomnia.io
 - zrobic cross-reference z grami wlasnie predkosci postaci i pociskow i zoom zeby dobrac
 - kosmiczne assety tutoriala jako oficjalne (content/gfx + test_scene_images/flavours, tutorial.json bez lokalnych plikow)
 	- najpierw CC0: mglawice, gwiazdy, mgla, muzyka

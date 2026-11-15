@@ -23,7 +23,6 @@ inline void make_canon_config(config_json_table& result, bool is_dedicated_serve
 
 		if (concurrency <= 4) {
 			hrtf = false;
-			result.window.max_fps.value = 60;
 		}
 
 #if !NDEBUG
